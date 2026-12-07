@@ -20,8 +20,9 @@ The devnet is the network the community can watch during active development. It
 carries a distinct chain ID so it can never share an identity with testnet or
 mainnet, while running the same production configuration as mainnet.
 
-A public devnet is **not yet live** — see the roadmap in
-[`ROADMAP.md`](../ROADMAP.md).
+The public Mainchain devnet is **live**, together with a faucet and a block
+explorer. See the roadmap in [`ROADMAP.md`](../ROADMAP.md) for what is done and
+what is still open.
 
 ## Node ports
 
